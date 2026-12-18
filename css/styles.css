@@ -286,8 +286,9 @@ section.Service\ Area .row {
     gap: 20px;
 }
 
-.contact-form label [for="description"] {
-    grid-column: 1 / -1;
+/* Make Description of Service span both columns */
+.contact-form label[for="description"] {
+  grid-column: 1 / -1;
 }
 
 /* Style all inputs and the textarea */
