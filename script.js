@@ -10,3 +10,10 @@ window.addEventListener("DOMContentLoaded", function () {
       if (footerTarget) footerTarget.innerHTML = footerHTML;
   });
 });
+
+function loadInclude(url) {
+  return fetch(url).then(response => {
+      if (!response.ok) throw new Error(`Failed to load ${url}: ${response.status}`);
+      return response.text();
+  });
+}
