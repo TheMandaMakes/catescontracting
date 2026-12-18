@@ -380,27 +380,19 @@ section.Service\ Area .row {
 
 /* FOOTER = the bottom of the page */
 footer {
-    padding-bottom: 0;
-    padding left: 0;
-    padding right: 0;
-    max-width: 1100px;
-    margin: 0 auto;
-    padding: 40px 20px;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    gap: 40px;
+    width: 100%;
+    margin: 0;
+    padding: 0;
 }
 
 footer nav {
-    /* Flex places the menu items next to one another. */
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    align-items: start;
-    gap: 32px;
-    padding: 24px 24px 8px;
-    background-color: #A89A82;  
-    color: #3A3A3A; 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 80px;
+    padding: 32px 24px;
+    background-color: #A89A82;
+    color: #ffffff;
 }
 
 .footer-left {
@@ -432,9 +424,8 @@ footer nav a {
 }
 
 footer p, .footer-address {
-    color: fff;
+    color: #fff;
 }
-footer 
 
 .google-column {
     flex: 1;
@@ -460,7 +451,7 @@ footer
 }
 .footer-address {
     font-size: 13px;
-    color: #2E2620;
+    color: #ffffff;
     text-align: center;
 }
 
@@ -477,10 +468,11 @@ footer
 .sitemap a {
     color: #ffffff;
     text-decoration: none;
-    font-size: 16px; /* larger, more readable links */
+    font-size: 16px;
     line-height: 1.6;
     display: block;
-    padding: 6px 0; /* vertical spacing between rows */
+    padding: 6px 0;
+    white-space: nowrap;
 }
 
 .sitemap-column {
