@@ -268,6 +268,100 @@ section.Service\ Area .row {
         grid-template-columns: 1fr 2fr;
     }
 }
+/* Outer card container */
+.contact-form {
+    max-width: 700px;
+    margin: 40px auto;
+    padding: 32px;
+    background-color: fff;
+    border: 1px solid #e0e0e0;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+    box-sizing: border-box;
+}
+/* Turn form into a 2-column grid */
+.contact-form form {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+.contact-form label [for="description"] {
+    grid-column: 1 / -1;
+}
+
+/* Style all inputs and the textarea */
+.contact-form input,
+.contact-form textarea {
+  width: 100%;
+  padding: 12px 14px;
+  font-size: 1rem;
+  font-family: inherit;
+  font-weight: 400;
+  color: #2b2b2b;
+  background-color: #fafafa;
+  border: 1px solid #cccccc;
+  border-radius: 6px;
+  box-sizing: border-box;
+  transition: border-color 0.2s, background-color 0.2s;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+  outline: none;
+  border-color: #a69884; /* Matches your Services background */
+  background-color: #ffffff;
+}
+
+.contact-form textarea {
+    min-height: 120px;
+    resize: vertical;
+}
+
+/* Style both buttons */
+.contact-form button {
+  padding: 12px 24px;
+  font-size: 1rem;
+  font-weight: 600;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+/* Reset button */
+.contact-form button[type="reset"] {
+  background-color: #e5e5e5;
+  color: #333333;
+}
+
+.contact-form button[type="reset"]:hover {
+  background-color: #d4d4d4;
+}
+
+/* Send Email button */
+.contact-form button[type="submit"] {
+  background-color: #a69884;
+  color: #ffffff;
+}
+
+.contact-form button[type="submit"]:hover {
+  background-color: #8f826f;
+}
+
+/* Mobile: stack into 1 column */
+@media (max-width: 600px) {
+  .contact-form {
+    margin: 20px 16px;
+    padding: 20px;
+  }
+
+  .contact-form form {
+    grid-template-columns: 1fr;
+  }
+}
+
+
 
 /* FOOTER = the bottom of the page */
 footer {
