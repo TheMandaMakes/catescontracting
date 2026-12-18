@@ -222,7 +222,53 @@ h3 {
     color: black;
   }
 
-  .sussex-grid {
+  .service-areas {
+    padding: 40px 24px;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.service-areas h2 {
+    text-align: center;
+    margin-bottom: 32px;
+}
+
+.service-areas h3 {
+    text-align: center;
+    margin-bottom: 16px;
+}
+
+.kent-grid,
+.sussex-grid {
+    background-color: #f0f0f0;
+    border: 1px solid #e0e0e0;
+    border-radius: 10px;
+    padding: 24px;
+    height: 100%;
+}
+
+.kent-grid ul,
+.sussex-grid ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.kent-grid li,
+.sussex-grid li {
+    padding: 4px 0;
+    font-size: 16px;
+}
+
+.kent-grid {
+    text-align: center;
+}
+
+.sussex-grid {
+    text-align: center;
+}
+
+  /* .sussex-grid {
     margin-top: 16px;
     background-color: #f8fafc;
     border: 1px solid #e2e8f0;
@@ -230,7 +276,7 @@ h3 {
     padding: 24px 20px;
     box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
     justify-content: center;
-}
+} */
 
 .kent-grid {
     margin-top: 16px;
@@ -269,7 +315,8 @@ section.Service\ Area .row {
     }
 }
 
-.parallax {
+/* HP - CONTACT FORM */
+parallax {
     background-image: url(../images/iStock-926327710.jpg);
     min-height: 500px;
     background-attachment: fixed;
