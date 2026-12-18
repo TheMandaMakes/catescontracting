@@ -47,6 +47,11 @@ header {
     max-width: 1200px;
     margin: 0 auto;
     gap: 20px;
+    min-height: 100px;
+}
+
+#site-footer {
+    min-height: 180px;
 }
 
 /* NAV = the menu that contains all the navigation links */
