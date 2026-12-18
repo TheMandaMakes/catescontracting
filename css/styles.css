@@ -268,6 +268,19 @@ section.Service\ Area .row {
         grid-template-columns: 1fr 2fr;
     }
 }
+
+.parallax {
+    background-image: url(/images/iStock-926327710.jpg);
+    min-height: 500px;
+    background-attachment: fixed;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
 /* Outer card container */
 .contact-form {
     max-width: 700px;
