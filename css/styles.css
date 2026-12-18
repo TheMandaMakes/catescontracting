@@ -383,6 +383,13 @@ footer {
     padding-bottom: 0;
     padding left: 0;
     padding right: 0;
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 40px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 40px;
 }
 
 footer nav {
@@ -423,6 +430,11 @@ footer nav a {
     /* Set the link text color. */
     color: white;
 }
+
+footer p, .footer-address {
+    color: fff;
+}
+footer 
 
 .google-column {
     flex: 1;
