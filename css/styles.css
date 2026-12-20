@@ -104,9 +104,9 @@ header nav a {
     padding: 0 6px;
 }
 
-.welcome {
+/* .welcome {
 
-}
+} */
 
 SECTION = each main group of content on the home page (excluding full-bleed sections)
 section:not(.services-section) {
@@ -283,7 +283,7 @@ h3 {
     justify-content: center;
 } */
 
-.kent-grid {
+/* .kent-grid {
     margin-top: 16px;
     background-color: #f8fafc;
     border: 1px solid #e2e8f0;
@@ -291,7 +291,7 @@ h3 {
     padding: 24px 20px;
     text-align: center;
     box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
-}
+} */
 
 .no-bullets {
     list-style-type: none;
