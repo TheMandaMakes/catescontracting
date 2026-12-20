@@ -108,8 +108,18 @@ header nav a {
 
 }
 
-/* SECTION = each main group of content on the home page (excluding full-bleed sections) */
+SECTION = each main group of content on the home page (excluding full-bleed sections)
+section:not(.services-section) {
+    /* Add space inside each section. */
+    padding: 16px;
 
+    /* Let the section shrink on small screens, but stop at 1000px. */
+    width: 90%;
+    max-width: 1000px;
+
+    /* 0 = no top/bottom margin; auto = center left/right. */
+    margin: 0 auto;
+}
 
 /* Prevent horizontal scrollbar overflow */
 html, body {
