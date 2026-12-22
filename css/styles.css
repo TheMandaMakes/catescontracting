@@ -1,4 +1,13 @@
 /* BODY = everything the visitor can see on the page */
+
+
+* {
+  font-family: "Montserrat", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: <weight>;
+  font-style: normal;
+}
+
 body {
     /* Use Quicksand first. The other fonts are backups. */
     font-family: "Barlow", system-ui, -apple-system, "Open Sans", Roboto, sans-serif;
